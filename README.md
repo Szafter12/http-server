@@ -1,9 +1,9 @@
 # Custom HTTP Server
 
-A High-Performance, Multi-Threaded HTTP/1.1 Web Server Built from Scratch in C.
+A High-Performance, Multi-Threaded HTTP Web Server Built from Scratch in C.
 
 ### What the project is
-A low-level HTTP/1.1 web server written entirely from scratch in C using standard POSIX APIs. The server leverages a multi-threaded architecture (POSIX Threads) to serve static files (HTML, CSS, assets) and dynamic content (via PHP-CGI) concurrently over TCP/IP, featuring robust I/O streams, defensive path sanitation, and automated regression testing.
+A low-level HTTP web server written entirely from scratch in C using standard POSIX APIs. The server leverages a multi-threaded architecture (POSIX Threads) to serve static files (HTML, CSS, assets) and dynamic content (via PHP-CGI) concurrently over TCP/IP, featuring robust I/O streams, defensive path sanitation, and automated regression testing.
 
 ### Aim
 The primary aim of this project is to gain a deep, foundational understanding of network programming, concurrency, and low-level systems engineering in C. It serves as a hands-on exploration of the raw socket lifecycle, thread safety, manual HTTP protocol parsing, memory management, and POSIX system calls without relying on third-party libraries or web frameworks.
